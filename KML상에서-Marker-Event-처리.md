@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/6070837/adding-click-event-to-kmllayer-placemarks-and-markers
